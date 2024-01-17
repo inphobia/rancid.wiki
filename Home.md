@@ -17,7 +17,7 @@
 ### what are the drawbacks
 
 * when adding the second device type a branch was created for all changes, making it harder to try and get it merged into official rancid
-* i do not plan on making releases, either source or compiled, available. i do not want to give any impression that this is supported by haussli.
+* i do not plan on making releases, either source or compiled, available. i do not want to give any impression that this is supported by haussli. the releases that are available are from the original code fork.
 * it's mostly for my personal use, not a staging place for new device types. you are ofcourse free to clone this and change it. see below for added device types.
 
 ### history
