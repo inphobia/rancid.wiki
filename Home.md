@@ -42,11 +42,13 @@ this will be updated when a sync of the offical repo happens.
 
 * written by j. r. binks and found here: https://github.com/jrbinks/rancid-arubaoscx
 * imported as is into this repo, changed to fit into the build system and docs
-* need to make complaint with filtering & sorting options from rancid.conf
+* need to make compliant with filtering & sorting options from rancid.conf
 
 ### brocade fos - planned
 
 * is a branch on the official repo but never imported: https://github.com/haussli/rancid/tree/brcdfos
 * seems to be at the least a very good starting point
 
+## other changes
 
+* make newer grep version stop complaining, patch submitted upstream https://github.com/haussli/rancid/pull/59
