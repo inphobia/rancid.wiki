@@ -2,23 +2,29 @@
 
 ## general
 
+* general: the how, what & why.
+* device types: added or planned device support.
+° other changes: other fixes & tweaks.
+
 ### relation to the official rancid
 
-* all changes are unofficial, so don't bother the rancid mailing list with questions about these changes
-* the repository is cloned from the official rancid repo in a fairly clean way, merging changes should be doable at least for now
+* all changes are unofficial, so don't bother the rancid mailing list with questions about these changes.
+* the repository is cloned from the official rancid repo in a fairly clean way, merging changes should be doable at least for now.
 
 ### what you need to know about this repo
 
-* the goal is to have a rancid version that can be kept up to date & supports extra devices i need
+* the goal is to have a rancid version that can be kept up to date & supports extra devices i need.
 * it tries to mimic things how rancid does it, including code layout, documentation style, etc...
-* to make merging easier some changes have been left out, they're listed below
+* to make merging easier some changes might have been left out, they're listed below if this is the case.
 * documentation has been added modeled on other modules, but as most modules is somewhat barebones.
 
 ### what are the drawbacks
 
-* when adding the second device type a branch was created for all changes, making it harder to try and get it merged into official rancid
-* i do not plan on making releases, either source or compiled, available. i do not want to give any impression that this is supported by haussli. the releases that are available are from the original code fork.
-* it's mostly for my personal use, not a staging place for new device types. you are ofcourse free to clone this and change it. see below for added device types.
+* when adding the second device type a branch was created for all changes, making it harder to try and get it merged into official rancid.
+* i do not plan on making releases, either source or compiled, available. i do not want to give any impression that this is supported by haussli. the releases that are available in this repo are from the original code fork.
+* adding tags is under consideration both for marking specific milestones and to provide downloadable tarballs for those who don't want to clone the repo to get a specific revision.
+* it's mostly for my personal use, not a staging place for new device types. you are ofcourse free to clone this and change it. see below for added 
+device types.
 
 ### history
 
