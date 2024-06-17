@@ -39,7 +39,7 @@ https://github.com/inphobia/rancid/tree/a284ae45f26453d2a952b524be96d46283aafca3
 
 this will be updated when a sync of the offical repo happens.
 
-### hiveos - completed
+### hiveos / iq engine - completed
 
 * written by myself
 * has code changes to clogin to support it's prompt & configuration saving.
